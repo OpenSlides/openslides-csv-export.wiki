@@ -1,3 +1,8 @@
 Welcome to the openslides-csv-export wiki!
 
-[[Steps for a release]]
+# For Users
+
+Nothing here at the moment
+
+# For Developers
+* [[Steps for a release]]
