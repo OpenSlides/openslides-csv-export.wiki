@@ -1,3 +1,5 @@
+See https://github.com/OpenSlides/OpenSlides/wiki/Make-Release for further details.
+
 1. Check repository
   * Check `README.rst` and its installing instructions, esp. check install links and version number.
   * Check `CHANGELOG` entries.
@@ -14,6 +16,7 @@
 
 3. Tag release commit
   * Tag the release commit with the version number. Care of the email address of the tagger.
+  * Push the new tag to the upstream repository.
 
-4. Build packages
-  * Build the packages and upload them to openslides.org and PyPI.
+4. Build package
+  * Build the package, test and upload it to openslides.org and PyPI.
