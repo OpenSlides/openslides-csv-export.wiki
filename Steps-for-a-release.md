@@ -1,8 +1,19 @@
-* Check README.rst and its installing instructions, esp. check install link and version number.
-* Check setup.py and requirements_production.txt
-* Merge all outstanding changes into master branch.
-* Setup two commits:
-  * Delete '-dev' in the version string, set release date in README.rst.
-  * Update version string and reinsert '-dev', set new version number in README.rst, delete release date, update install link for next version.
-* Tag the release commit with the version number. Care of the email address of the tagger.
-* Build the packages and upload them to openslides.org and PyPI.
+1. Check repository
+  * Check `README.rst` and its installing instructions, esp. check install links and version number.
+  * Check `CHANGELOG` entries.
+  * Check `setup.py`, `MANIFEST.in`, `requirements_production.txt` and `requirements.txt`.
+  * Merge all outstanding changes into master branch.
+
+2. Setup release commit and the following commit
+  * Create new local branch.
+  * Delete `-dev` in the version string in `__init__.py`, set release date in `README.rst`.
+  * Create release commit.
+  * Update version string  in `__init__.py` and reinsert `-dev`, set new version number in `README.rst`, delete release date, update install link for next version.
+  * Create the following commit.
+  * Push these two commits to personal upstream, create pull request and merge it.
+
+3. Tag release commit
+  * Tag the release commit with the version number. Care of the email address of the tagger.
+
+4. Build packages
+  * Build the packages and upload them to openslides.org and PyPI.
