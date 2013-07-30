@@ -1,9 +1,8 @@
 See https://github.com/OpenSlides/OpenSlides/wiki/Make-Release for further details.
 
 1. Check repository
-  * Check `README.rst` and its installing instructions, esp. check install links and version number.
-  * Check `CHANGELOG` entries.
-  * Check `setup.py`, `MANIFEST.in`, `requirements_production.txt` and `requirements.txt`.
+  * Check `README.rst` and its installing instructions, esp. check install links and version number, also in Changelog section.
+  * Check `AUTHORS`, `setup.py`, `MANIFEST.in`, `requirements_production.txt` and `requirements.txt`.
   * Merge all outstanding changes into master branch.
 
 2. Setup release commit and the following commit
