@@ -14,7 +14,7 @@ See https://github.com/OpenSlides/OpenSlides/wiki/Make-Release for further detai
   * Push these two commits to personal upstream, create pull request and merge it.
 
 3. Tag release commit
-  * Tag the release commit with the version number. Care of the email address of the tagger.
+  * Tag the release commit with the version number. Use annotate tag. Care of the tagger's email address.
   * Push the new tag to the upstream repository.
 
 4. Build package
