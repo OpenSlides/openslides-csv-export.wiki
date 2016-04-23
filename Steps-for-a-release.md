@@ -18,18 +18,17 @@ See https://github.com/OpenSlides/OpenSlides/wiki/Make-Release for further detai
   * Merge release pull request.
 
 5. Tag release commit
-  * Tag the release commit with the version number. Use annotate tag. Care of the tagger's email address.
+  * Checkout master and pull from main master.
+  * Tag the merge commit with the version number. Use annotate tag. Care of the tagger's email address.
   * Push the new tag to the upstream repository.
 
 6. Upload package
   * Upload package to openslides.org and PyPI.
 
 7. Merge release commit back to development branch.
-  * TODO
-  * Checkout
+  * Checkout release branch.
   * Update version string  in `__init__.py` and reinsert `-dev`, update install version number in `README.rst`, insert new heading in Changelog section with new version number.
   * Create the following commit.
-  * Push these two commits to personal upstream, create pull request and merge it.
-
-
-
+  * Checkout development branch.
+  * Merge release branch into development branch.
+  * Push development branch into main upstream.
