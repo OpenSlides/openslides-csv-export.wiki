@@ -25,10 +25,8 @@ See https://github.com/OpenSlides/OpenSlides/wiki/Make-Release for further detai
 6. Upload package
   * Upload package to openslides.org and PyPI.
 
-7. Merge release commit back to development branch.
+7. Bring back release commit to development branch.
   * Checkout release branch.
   * Update version string  in `__init__.py` and reinsert `-dev` or inster `-post`, insert new heading in Changelog section with new version number.
   * Create the following commit.
-  * Checkout development branch.
-  * Merge release branch into development branch.
-  * Push development branch into main upstream.
+  * Push branch to personal upstream, create pull request against development branch and merge it.
