@@ -27,7 +27,7 @@ See https://github.com/OpenSlides/OpenSlides/wiki/Make-Release for further detai
 
 7. Merge release commit back to development branch.
   * Checkout release branch.
-  * Update version string  in `__init__.py` and reinsert `-dev`, update install version number in `README.rst`, insert new heading in Changelog section with new version number.
+  * Update version string  in `__init__.py` and reinsert `-dev` or inster `-post`, insert new heading in Changelog section with new version number.
   * Create the following commit.
   * Checkout development branch.
   * Merge release branch into development branch.
